@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HearthLedger — the Wijaya household budget book</title>
+<meta name="description" content="HearthLedger keeps one household's money in one place: income and spending, monthly budgets, savings goals and a plain monthly report.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to the budget</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#/dashboard" aria-label="HearthLedger home">
+      <span class="wordmark-mark" aria-hidden="true">H</span>
+      <span class="wordmark-text">HearthLedger</span>
+    </a>
+    <nav class="site-nav" aria-label="Budget sections">
+      <a href="#/dashboard" data-route="dashboard">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budget" data-route="budget">Budget</a>
+      <a href="#/goals" data-route="goals">Goals</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+    <p class="household-chip">Wijaya household · November 2026</p>
+  </div>
+</header>
+<main id="main" class="wrap"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HearthLedger</strong> — a household budget book. Your entries live only in this browser, on this device.</p>
+    <p>Figures are the Wijaya household's November 2026 books. Add, edit or delete anything; use “Reset demo data” on the Reports page to start over.</p>
+  </div>
+</footer>
+</body>
+</html>
